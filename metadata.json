@@ -1,0 +1,6 @@
+{
+  "name": "Aakar Studios",
+  "description": "Multidisciplinary creative and digital production studio in Bengaluru specializing in graphic design, 2D & 3D animation, architectural visualization, VFX, and UI/UX web development.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
